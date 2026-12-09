@@ -1,0 +1,51 @@
+RETAIL BUSINESS 360 | Synthetic training data | INR
+Main period: 2023-2025. Import Sales folder using Power Query. Keep Refresh_Challenge outside that folder until the refresh test; extend Calendar for 2026 and future purchase delivery dates. Discount is a fraction (0.15 = 15%). SellingPrice is before discount. Returns are separate and link by OrderLineID; use shared dimensions for filtering. Inventory is a sampled monthly closing snapshot, not daily or full coverage; use snapshot-based inventory metrics and disclose coverage. Purchase orders are separate simulated procurement records, not a reconciliation ledger for inventory receipts. Targets are two wide tables: unpivot month columns and merge by store/year/month; 1080 store-month combinations. Raw data intentionally includes mixed dates, duplicate sales lines, invalid customer IDs, negative quantities, inconsistent channel labels and missing ages. No real personal data. All values are simulated.
+
+File row counts (excluding headers):
+Stores: 30
+Products: 500
+Customers: 5000
+Sales/2023-01: 1343
+Sales/2023-02: 1341
+Sales/2023-03: 1375
+Sales/2023-04: 1310
+Sales/2023-05: 1400
+Sales/2023-06: 1411
+Sales/2023-07: 1425
+Sales/2023-08: 1410
+Sales/2023-09: 1337
+Sales/2023-10: 1421
+Sales/2023-11: 1368
+Sales/2023-12: 1444
+Sales/2024-01: 1431
+Sales/2024-02: 1336
+Sales/2024-03: 1412
+Sales/2024-04: 1320
+Sales/2024-05: 1485
+Sales/2024-06: 1350
+Sales/2024-07: 1447
+Sales/2024-08: 1458
+Sales/2024-09: 1395
+Sales/2024-10: 1434
+Sales/2024-11: 1339
+Sales/2024-12: 1410
+Sales/2025-01: 1381
+Sales/2025-02: 1269
+Sales/2025-03: 1395
+Sales/2025-04: 1390
+Sales/2025-05: 1446
+Sales/2025-06: 1426
+Sales/2025-07: 1409
+Sales/2025-08: 1479
+Sales/2025-09: 1315
+Sales/2025-10: 1460
+Sales/2025-11: 1317
+Sales/2025-12: 1368
+Returns: 3000
+Suppliers: 100
+PurchaseOrders: 10000
+Inventory: 20016
+Targets_Revenue: 90
+Targets_Profit: 90
+Calendar: 1096
+Refresh_Challenge/2026-01: 1000
